@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>onClick</title>
+    <link rel="stylesheet" href="./sriprakash.css">
+</head>
+<style>
+    #container{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+    }
+</style>
+<body>
+<center>
+<button onclick="myFunction()" class="btn">Click Me</button>
+<h4 id="demo1"></h4>
+<div id="container">
+<p id="text"></p>
+<div id="max">
+<img id="demo2">
+<p id="content"></p>
+<p id="preparation"></p>
+</div>
+<div id="max1">
+<img id="demo3" >
+<p id="content1"></p>
+<p id="preparation1"></p>
+</div>
+<div id="max2">
+<img id="demo4" >
+<p id="content2"></p>
+<p id="preparation2"></p>
+</div>
+</div>
+</center>
+
+
+<script>
+    function myFunction() {
+    document.getElementById("demo1").innerHTML
+    = "Nutrients";
+    document.getElementById("text").innerHTML = "Calories : 2897.89  Carbohydrates : 182.3G  Fat : 162.78G  Protien : 181.28G";
+
+const pic = document.getElementById("demo2");
+    pic.setAttribute ("src",".vscode/Chili Garlic Chicken Recipe.jpg");
+    pic.style.width = "230px";
+    pic.style.height = "230px";
+    pic.style.borderRadius = "10px"
+
+
+
+const pic1 = document.getElementById("demo3");
+    pic1.setAttribute ("src","Healthy Sprout Salad Recipe.jpg");
+    pic1.style.width = "230px";
+    pic1.style.height = "230px";
+    pic1.style.borderRadius = "10px"
+
+
+
+
+const pic2 = document.getElementById("demo4");
+    pic2.setAttribute ("src","Healthy Breakfast Bowl Recipe for a Fresh Start.jpg");
+    pic2.style.width = "230px";
+    pic2.style.height = "230px";
+    pic2.style.borderRadius = "10px"
+
+document.getElementById("content").innerHTML = "🌶️ Chili Garlic Chicken Recipe";
+document.getElementById("content1").innerHTML = "🍓 Healthy Breakfast Bowl Recipe for a Fresh Start";
+document.getElementById("content2").innerHTML = "🥗 Healthy Sprout Salad Recipe";
+
+document.getElementById("preparation").innerHTML = "Preparation Time: 40 minutes";
+document.getElementById("preparation1").innerHTML = "Preparation Time: 20 minutes";
+document.getElementById("preparation2").innerHTML = "Preparation Time: 15 minutes";
+
+const max = document.getElementById("max");
+max.style.width = "230px";
+max.style.height = "430px";
+max.style.border = "1px solid black";
+max.style.padding = "10px";
+max.style.borderRadius = "10px";
+
+
+const max1 = document.getElementById("max1");
+max1.style.width = "230px";
+max1.style.height = "430px";
+max1.style.border = "1px solid black";
+max1.style.padding = "10px";
+max1.style.borderRadius = "10px"
+
+
+const max2= document.getElementById("max2");
+max2.style.width = "230px";
+max2.style.height = "430px";
+max2.style.border = "1px solid black";
+max2.style.padding = "10px";
+max2.style.borderRadius = "10px"
+
+
+    }
+
+
+  
+
+
+document.getElementById("list").addEventListener("click", (e) => {
+  if (e.target.tagName === "LI") {
+    console.log("Clicked:", e.target.textContent);
+  }
+});
+
+
+
+
+
+</script>
+</div>
+</body>
+</html>

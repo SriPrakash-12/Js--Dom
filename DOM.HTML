@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learing DOM </title>
+    <style>
+
+#grandfather{
+    background-color: black;
+    color: white;
+   height: 300px;
+   width: 300px;
+   display: flex;
+align-items: center;
+   justify-content: center;
+   padding: 50px;
+}
+
+#parent{
+    background-color: blue;
+    height: 200px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   padding: 50px;
+}
+#child{
+    background-color: blueviolet;
+    height: 100px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   padding: 50px;
+}
+    </style>
+</head>
+<body>
+    <h1> Learning dom manipulation </h1>
+
+    <h2> What is DOM?</h2>
+    <p>DOM stands for Document Model in programming interface for html and xml</p>
+
+    <h2>What is the purpose of DOM?</h2>
+    <p>It represents the page so that program can change the document structure,style,and content.</p>
+
+    <h2>
+         => The DOM treats the entire HTML documents as a tree structure Where :-
+     </h2>
+
+<ul>
+    <li>Each element is a node,</li>
+    <li>HTML tags becomes elements nodes,</li>
+    <li>Text becomes text nodes,</li>
+    <li>comments becomes comment nodes,etc...</li>
+</ul>
+
+<div id="container">
+    <h1 id="title">Hello Dom</h1>
+    <p class="text">Welcome To Dom Manipulation</p>
+    <p class="text">Learning JavaScript</p>
+</div>
+<br>
+<br>
+<div id="box"><strong>hello</strong>world</div>
+
+<img 
+id="pic"
+src="./world.jpeg"
+width="100px"
+height="100px"
+/>
+
+<div id="hello"> this is 
+   <h2>hello 1234 </h2>
+</div> 
+
+ <span> hello span</span>
+<br>
+<br>
+<div id="world"> hello world javascript </div>
+
+<h1> Event handing </h1>
+<br>
+<br>
+<h3>Lorem ipsum dolor sit amet.</h3>
+<br>
+<br>
+<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iusto, non?\</p>
+<br>
+<br>
+<button id="btn"> click Me </button>
+<br>
+<br>
+<form id="form">
+    <fieldset>
+    <label for="name">Enter your Name :</label>
+    <input type="text" placeholder="your Name" id="name">
+    <br>
+    <br>
+    <label for="age">Enter your age :</label>
+    <input type="number" placeholder="your age" id="age">
+    <br>
+    <br>
+    <label for="email">Enter your EmailId :</label>
+    <input type="email" placeholder="your EmailId" id="email">
+    <br>
+    <br>
+     <button>reset</button>
+     <button>submit</button>
+     </fieldset>
+</form>
+<br>
+<br>
+<div id="remove">
+    <h2> remove child </h2>
+</div>
+<br>
+<br>
+<div id="mouse">
+<h1 style="background-color: aqua; width: 100px; height: 100px; padding: 50px; margin: 30px;" >hello</h1>
+</div>
+<br>
+<br>
+<div id="keydown">
+    <p>Lorem ipsum dolor sit amet.</p>
+</div>
+<br>
+<br>
+<div id="keyup">
+    <p>Lorem ipsum dolor sit amet.</p>
+</div>
+<br>
+<br>
+<div id="keypress">
+    <p>Lorem ipsum dolor sit amet.</p>
+</div>
+<br>
+<br>
+<div id="grandfather">
+    outer
+    <div id="parent">
+        middle
+        <div id="child">inner</div>
+    </div>
+</div>
+<!-- <ul id="list">
+    <li id="one">one</li>
+    <li id="two">two</li>
+    <li id="three">three</li>
+</ul> -->
+
+<ul id="list"></ul>
+
+<input type="text" placeholder="your name" id="text">
+<h2 id="output"></h2>
+ <div id="input">
+    <p id="style"></p>
+    </div>
+    <div id="color"></div>
+<!--    
+    <button onclick="myFunction()" >Click Me</button>
+    <button onclick="oneFunction()">clear</button>
+<p id="demo1"></p>
+<p id="demo2"></p> -->
+<input type="text" placeholder="type to search" id="search" name="search">
+
+<div id="result"></div>
+<br>
+<br>
+<div style="background-color: yellow;" >
+    <p id="scroll" ></p>
+</div>
+<br>
+<br>
+<div id="person"></div>
+    <form action="" id="formsub">
+  <fieldset>
+    <label>Name</label>
+    <input type="text" placeholder="enter your name" class="requi">
+
+    <label>Age</label>
+    <input type="number" placeholder="enter your age" class="requi">
+
+    <label>Address</label>
+    <input type="text" placeholder="enter your address" class="requi">
+
+    <button onclick="submitForm()">Submit</button>
+  </fieldset>
+  </form>
+
+<script src="./index.js"></script>
+
+</body>
+</body>
+</html>
